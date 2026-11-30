@@ -59,15 +59,15 @@ Training behaviour was monitored using TensorBoard.
 - Rewards showed noticeable improvements throughout training.
 - A particularly significant increase occurred around 500k timesteps, suggesting the agent had discovered more effective driving strategies.
 
-![rollout/ep_rew_mean](./img/rollout_ep_rew_mean.svg)
+![rollout/ep_rew_mean](./0.01_ent/img/rollout_ep_rew_mean.svg)
 
 **Model Confidence**
 Around 500k timesteps, the agent appears to have discovered more effective driving strategies, resulting in a noticeable reward increase. The simultaneous rise in approximate KL suggests larger policy updates during this period, while the decrease in entropy suggests the agent was becoming more confident in its actions.
 
 `train/approx_kl`
-![train_approx_kl](./img/train_approx_kl.svg)
+![train_approx_kl](./0.01_ent/img/train_approx_kl.svg)
 `train/entropy_loss`
-![train_entropy_loss](./img/train_entropy_loss.svg)
+![train_entropy_loss](./0.01_ent/img/train_entropy_loss.svg)
 
 
 
@@ -86,7 +86,7 @@ $$
 - One possible explanation is that the agent's improved driving behaviour resulted in returns that the critic had not yet learned to predict accurately.
 
 `train/value_loss`
-![train_value_loss](./img/train_value_loss.svg)
+![train_value_loss](./0.01_ent/img/train_value_loss.svg)
 
 ## Model Evaluation
 
@@ -98,7 +98,7 @@ The trained model was evaluated over **30 episodes** using both deterministic an
 | Reward standard deviation | 284.7 | 183.1 |
 | Mean episode length | 996.3 | 1000 |
 
-![ep_rewards](./img/baseline_ep_reward.png)
+![ep_rewards](./0.01_ent/img/baseline_ep_reward.png)
 
 Deterministic evaluation performed better on average, suggesting that selecting the most probable action produced more effective driving behaviour than sampling from the policy distribution.
 
