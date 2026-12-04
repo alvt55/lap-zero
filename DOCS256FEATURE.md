@@ -3,14 +3,15 @@ rollout/ep_rew_mean
 - peaked 800, 100 more than baseline 
 
 train/approx_kl 
-- much lower 
-- much more fluctuations 
+- much lower peak 
+- peaks and stabilizes around 300k timesteps before baseline
+- meaning larger policy updates earlier on 
 
 train/entropy_loss 
-- similar to approx_kl, no major jump at 500k 
+- levels out to less entropy loss, more entropic overall 
 
 train/value_loss 
-- consistent value loss after 200k timesteps 
+- more consistent, and much smaller value loss, maybe having simplier feature dimensions could make the critic and actor align more in terms of expected rewards 
 
 
 evaluation results 
